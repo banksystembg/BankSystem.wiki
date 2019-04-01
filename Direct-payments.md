@@ -1,5 +1,3 @@
-# Direct payments
-***
 Direct payments are a way to securely pay on websites directly through a bank account without the need to provide card details.
 
 An example implementation of direct payments can be found in the included _DemoShop_ project.
