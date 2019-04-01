@@ -27,6 +27,6 @@ This functionality is implemented in the included _DemoShop_ project. After choo
 
 ![Card payment page](https://i.imgur.com/F2CQjBf.png)
 
-A payment request is then generated using the card details and sent to the issuing bank through the _CentralApi_. After the it is processed, the order is marked as completed on the My Orders page.
+A payment request is then generated using the card details and sent to the issuing bank through the _CentralApi_. After it is processed, the order is marked as completed on the My Orders page.
 
 ![Completed order](https://i.imgur.com/XalqLyv.png)
