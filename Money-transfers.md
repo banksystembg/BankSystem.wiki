@@ -1,5 +1,3 @@
-# Money transfers
-***
 BankSystem supports two types of money transfers - internal and global / worldwide. Both can be accessed by selecting the _New Payment_ option on the _Payment Orders_ menu on the navigation bar and selecting a transfer type.
 
 ![Payment Orders menu](https://i.imgur.com/mW433OF.png)
