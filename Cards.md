@@ -1,5 +1,3 @@
-# Cards
-***
 Cards are used for making purchases on merchant websites. They are connected to a bank account and can be created and deleted at any time.
 
 #### Card listing page
