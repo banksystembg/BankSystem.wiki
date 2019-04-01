@@ -56,10 +56,10 @@ To configure the CentralApi, please follow the steps below:
 
 |CentralApi database column      |BankSystem.Web appsettings.json key
 |--------------------------------|--------------------------------------
-|ShortName                       | _(none)_
 |Name                            |BankName
 |SwiftCode                       |UniqueIdentifier
 |Location                        |Country
+|BankIdentificationCardNumbers   |First3CardDigits
 
 4. Change the URLs so that the banks can connect to the _CentralApi_ and vice versa
  * Change the domain and port of the ApiAddress, PaymentUrl and CardPaymentUrl in the _CentralApi_ database
