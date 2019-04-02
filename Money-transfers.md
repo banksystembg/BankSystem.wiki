@@ -13,7 +13,7 @@ Internal transfers can be used to transfer money between two accounts within the
 ***
 ### Global / worldwide transfers
 
-> Note: Global transfers require the _CentralApi_ to be set up and running
+> Note: Global transfers require the _CentralApi_ to be [[set up and running|Getting started#configuration]]
 
 Global / worldwide transfers are used when transferring money between accounts in different BankSystem instances by relaying the transfers through the CentralApi. All communication is securely encrypted and signed to prevent tampering.
 
