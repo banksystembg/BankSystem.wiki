@@ -1,3 +1,7 @@
+Bank accounts hold information about their owner, balance, transactions, date of creation, etc.
+
+***
+### Home page
 On the home page, a logged in user can see the 10 most recent transactions from or to their accounts, as well as a list of all their bank accounts.
 
 ![Home page](https://i.imgur.com/3zUkvdP.png)
