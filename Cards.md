@@ -17,6 +17,9 @@ Deletions are permanent and a deleted card is invalidated immediately.
 
 ***
 ### Purchases
+
+> Note: Card purchases require the _CentralApi_ to be [[set up and running|Getting started#configuration]]
+
 To make a purchase, a user must provide the card number, cardholder name, expiration date, and security code to the merchant website.
 
 The first three digits of every card number correspond to a specific bank. They are used by the _CentralApi_ to route the payment request to the correct BankSystem instance, which then, after verification, initiates a transfer to the destination account specified in the request.
