@@ -8,7 +8,7 @@ An example implementation of direct payments can be found in the included _DemoS
 ### Making direct payments
 When the user chooses to use this option, the merchant website generates and digitally signs a payment request containing the amount, a description of the payment, and the details of the destination bank account.
 
-The user is then redirected to the _CentralApi_, where all supported banks will be listed and the user have to select the desired bank.
+The user is then redirected to the _CentralApi_, where all supported banks are listed and the user has to select theirs.
 
 ![Bank selection page](https://i.imgur.com/qsIBURY.png)
 
