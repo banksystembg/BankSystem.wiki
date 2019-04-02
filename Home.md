@@ -4,7 +4,7 @@ It supports connecting multiple banks together through the _CentralApi_. This al
 ## Wiki pages
 
 ### [[Getting started]]
->**This page contains important information on how to properly configure BankSystem and the CentralApi**
+>**This page contains important information on how to properly configure BankSystem and CentralApi**
 
 BankSystem consists of two base components - the bank web application and the _CentralApi_, which securely connects banks running on separate machines together to process [[transfers between different banks|Money transfers#Global--worldwide-transfers]], [[card payments|Cards#Purchases]] and [[direct payments|Direct payments]].
 
