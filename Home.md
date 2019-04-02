@@ -3,7 +3,7 @@ It supports connecting multiple banks together through the _CentralApi_. This al
 
 ## Project links
 
-We have set up a network of two BankSystem instances and one [[DemoShop]], connected through the _CentralApi_.
+We have set up a network of two BankSystem instances and one [[DemoShop]], connected through _CentralApi_.
 
 |Project |Address
 |-|-
@@ -28,7 +28,7 @@ BankSystem consists of two base components - the bank web application and the _C
 Bank accounts hold information about their owner, balance, transactions, date of creation, etc.
 
 ### [[Money transfers]]
-BankSystem supports two types of money transfers - internal and global / worldwide
+BankSystem supports two types of money transfers - internal and global / worldwide.
 
 ### [[Cards]]
 Cards are used for making purchases on other websites using the _CentralApi_.
