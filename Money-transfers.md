@@ -6,7 +6,7 @@ BankSystem supports two types of money transfers - internal and global / worldwi
 
 ***
 ### Internal transfers
-Internal transfers can be used to transfer money between two accounts within the same bank. On the Internal Transfer page, the user must choose a source account and enter a destination account number or select one of their own accounts from the drop-down menu, which automatically fills in the number of the selected account.
+Internal transfers are used to transfer money between two accounts within the same bank. On the Internal Transfer page, the user must choose a source account and enter a destination account number or select one of their own accounts from the drop-down menu, which automatically fills in the number of the selected account.
 
 ![Internal transfers](https://i.imgur.com/8u28BTg.png)
 
