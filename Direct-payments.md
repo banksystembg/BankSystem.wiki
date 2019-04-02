@@ -1,5 +1,7 @@
 Direct payments are a way to securely pay on websites directly through a bank account without the need to provide card details.
 
+> Note: Direct payments require the _CentralApi_ to be [[set up and running|Getting started#configuration]]
+
 An example implementation of direct payments can be found in the included _DemoShop_ project.
 
 ***
