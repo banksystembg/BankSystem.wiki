@@ -9,7 +9,7 @@ On the home page, users can purchase products and create new ones.
 ![Home page](https://i.imgur.com/HSmq7uG.png)
 
 #### Purchasing items
-When one of the _Buy now_ buttons on the home page is clicked, a dialog box appears, where the user can choose a payment type or cancel the order.
+When the _Buy now_ button on the home page is clicked, a dialog box appears, where the user can choose a payment type or cancel the order.
 
 ![Purchase dialog box](https://i.imgur.com/9aMYeHN.png)
 
