@@ -17,7 +17,7 @@ All of these projects have a demo account already registered:
 |-----------------	|----------
 | test@test.com         | Test123$
 
-Additionally, all bank accounts created have an initial balance of €500.
+Additionally, all bank accounts created in this network have an initial balance of €500 for demonstration purposes.
 
 ## Wiki pages
 
