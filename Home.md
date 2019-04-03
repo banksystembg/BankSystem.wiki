@@ -8,8 +8,8 @@ We have set up a network of two BankSystem instances and one [[DemoShop]], conne
 |Project |Address
 |-|-
 |**DemoShop** |https://banksystem-demoshop.azurewebsites.net/
-|**Bank system 1** (first instance) <br><br> **Transfer details:** <br> * Bank name - _Bank system_ <br> * Bank country - _Bulgaria_ <br> * Bank code - _ABC_ |https://banksystem1.azurewebsites.net/
-|**Bank system 2** (second instance) <br><br> **Transfer details:** <br> * Bank name - _Bank system 2_ <br> * Bank country - _Germany_ <br> * Bank code - _CBA_ |https://banksystem2.azurewebsites.net/
+|**Bank system 1** <br><br> **Transfer details:** <br> * Bank name - _Bank system_ <br> * Bank country - _Bulgaria_ <br> * Bank code - _ABC_ |https://banksystem1.azurewebsites.net/
+|**Bank system 2** <br><br> **Transfer details:** <br> * Bank name - _Bank system 2_ <br> * Bank country - _Germany_ <br> * Bank code - _CBA_ |https://banksystem2.azurewebsites.net/
 
 All of these projects have a demo account already registered:
 
