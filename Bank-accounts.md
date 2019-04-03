@@ -25,6 +25,6 @@ To help users more easily distinguish their accounts, a display name is shown in
 ![Account details pen icon](https://i.imgur.com/jnYRFxS.png)
 ![Home page pen icon](https://i.imgur.com/6E80Igh.png)
 
-After clicking on the pen icon, a dialog box appears, allowing a user to specify a new display name.
+After clicking on the pen icon, a dialog box appears, allowing the user to specify a new display name.
 
 ![Display name dialog box](https://i.imgur.com/xDMwFs3.png)
