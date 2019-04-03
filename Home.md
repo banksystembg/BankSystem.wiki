@@ -41,6 +41,10 @@ Direct payments are a way to securely pay on websites directly through a bank ac
 ### [[DemoShop]]
 DemoShop is an example web application implementing direct and card payments.
 
+### [[User settings]]
+
+### [[Bank administration]]
+
 ***
 ### Project information
 
