@@ -14,7 +14,7 @@ To access their account settings, users can click on the profile icon in the upp
 
 ## Password
 
-> Passwords must be at least 6 characters long and must contain at least one lowercase letter, uppercase letter, digit, and special character.
+> Passwords must be at least 6 characters long and must contain at least one lowercase letter, uppercase letter and digit.
 
 When the user clicks on the _Change password_ button on the _Account settings_ page, they are asked to type their old password and choose a new one.
 
