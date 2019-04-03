@@ -22,7 +22,7 @@ When the user clicks on the _Change password_ button on the _Account settings_ p
 
 ## Two-factor authentication
 
-Since two-factor authentication is very important for account security, a message appears every time to users who did not activate their two-factor authentication yet.
+Since two-factor authentication is very important for account security, users who have not activated two-factor authentication are shown a message after login.
 
 ![2FA prompt](https://i.imgur.com/3GlZ8kM.png)
 
