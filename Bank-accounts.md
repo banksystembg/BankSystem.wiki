@@ -8,7 +8,7 @@ On the home page, a logged in user can see the 10 most recent transactions from 
 
 ***
 ### Creating new accounts
-If a user would like to create a new bank account, they can click the blue _Create new account_ button on the right side of the home page. They can then optionally specify a display name, which is only visible to them, to more easily distinguish between their different accounts. All newly created accounts have a balance of €0.00.
+If a user would like to create a new bank account, they can click the blue _Create new account_ button on the right side of the home page. They can then optionally specify a display name, which is only visible to them, to more easily distinguish between their different accounts. All newly created accounts have a balance of €500.00 for demo purposes.
 
 ![Account creation page](https://i.imgur.com/I3lvVzO.png)
 
