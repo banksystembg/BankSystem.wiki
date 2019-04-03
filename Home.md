@@ -3,7 +3,7 @@ It supports connecting multiple banks together through the _CentralApi_. This al
 
 ## Project links
 
-We have set up a network of two BankSystem instances (so you can test global transfers) and one [[DemoShop]], connected through _CentralApi_.
+We have set up a network of two BankSystem instances and one [[DemoShop]], connected through _CentralApi_. This network supports all BankSystem functionality (e.g. [[Global transfers|Money transfers#Global--worldwide-transfers]], [[Direct payments]], [[Card payments|Cards#Purchases]]).
 
 |Project |Address
 |-|-
