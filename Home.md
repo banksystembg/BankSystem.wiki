@@ -55,6 +55,7 @@ DemoShop is an example web application implementing direct and card payments.
 * ASP.NET Core Web API
 * Entity Framework Core
 * asymmetric encryption
+* hybrid encryption
 * jQuery
 * AJAX
 * HTML
