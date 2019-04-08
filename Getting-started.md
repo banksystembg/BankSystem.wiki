@@ -94,7 +94,7 @@ Example:
 ```
 
 #### SendGrid
-The app uses SendGrid to send emails containing registration confirmation links, as well as to alert users when money has been transferred to or from their accounts.
+The app uses SendGrid to send emails containing registration confirmation links, as well as to notify users when money has been transferred to or from their accounts.
 
 Please follow the steps below to configure SendGrid:
 1. Register a [SendGrid](https://sendgrid.com/) account.
