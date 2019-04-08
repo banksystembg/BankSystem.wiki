@@ -2,7 +2,7 @@ Users can change their password and enable two-factor authentication at any time
 
 For security reasons, sessions are automatically terminated after 5 minutes of inactivity.
 
-Additionally, accounts are locked out for several minutes if a wrong password has been too many times in a row.
+Additionally, accounts are locked out for several minutes if a wrong password has been entered too many times in a row.
 
 ## Account settings
 
