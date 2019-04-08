@@ -74,7 +74,7 @@ To configure the CentralApi, please follow the steps below:
 
 ## External services
 
-The following services must be configured if you would like to register an account on the BankSystem.Web application. This is not necessary if you would like to use the automatically generated user.
+In order to register an account on the BankSystem.Web application, the following services must be configured. This is not necessary if you wish to use the automatically generated user.
 
 #### ReCaptcha
 The app uses ReCaptcha to protect the registration form against bots.
