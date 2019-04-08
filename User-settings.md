@@ -6,7 +6,7 @@ Additionally, accounts are locked out for several minutes if a wrong password ha
 
 ## Account settings
 
-To access their account settings, users can click on the profile icon in the upper-right corner and choose _Settings_.
+To access their account settings, users can click on the profile icon in the top right corner and choose _Settings_.
 
 ![Account settings menu](https://i.imgur.com/qjUOwuy.png)
 
