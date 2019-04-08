@@ -5,7 +5,7 @@ Cards are used for making purchases on merchant websites. They are connected to 
 
 ***
 ### Creation
-Cards are created by clicking on the _Create card_ button on the right on the card listing page, or by selecting the _Create new card_ option in the _Cards_ menu on the navigation bar, and then selecting an account for the card to be attached to.
+Cards are created by clicking on the _Create card_ button on the right hand side of the card listing page, or by selecting the _Create new card_ option in the _Cards_ menu on the navigation bar, and then selecting an account for the card to be attached to.
 
 ***
 ### Deletion
