@@ -3,7 +3,7 @@ BankSystem consists of two base components - the bank web application and the _C
 ***
 
 ## BankSystem.Web
-The BankSystem.Web web application can be found in the Web directory in the solution. It contains a lot of the functionality of our project.
+The BankSystem.Web web application can be found in the Web directory in the solution.
 
 >Note: If a connection to the _CentralApi_ cannot be established, a lot of functionality **will not work**. For example, [[global transfers|Money transfers#Global--worldwide-transfers]], [[card payments|Cards#Purchases]] and [[direct payments|Direct payments]] **require a connection**.
 
