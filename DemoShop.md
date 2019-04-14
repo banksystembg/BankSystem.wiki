@@ -50,4 +50,4 @@ In the _DirectPaymentsConfiguration_ section in _appsettings.json_, there are se
 * **CentralApiPaymentUrl** - The full CentralApi URL for processing direct payments  _(example:_ `https://centralapi.banksystem.com/pay`_)_. This is where the user will be redirected after clicking on the _Direct payment_ button.
 
 #### CardPaymentsConfiguration
-The value of _CentralApiCardPaymentsUrl_ is the full CentralApi URL for processing card payments  _(example:_ `https://centralapi.banksystem.com/api/cardpayments`_)_
+The value of **CentralApiCardPaymentsUrl** is the complete URL where payment details are sent for processing  _(example:_ `https://centralapi.banksystem.com/api/cardpayments`_)_
