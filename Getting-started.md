@@ -10,7 +10,7 @@ The BankSystem.Web web application can be found in the Web directory in the solu
 ### Bank details
 The bank details such as name, unique identifier, card prefix, and country can be found in the _Web/BankSystem.Web/appsettings.json_ file.
 
-They look like this:
+Example:
 ```
 "BankConfiguration": {
   "BankName": "Bank system",
