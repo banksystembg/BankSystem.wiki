@@ -1,4 +1,4 @@
-BankSystem supports two types of money transfers - internal and global / worldwide. Both can be accessed by selecting the _New Transfer_ option on the _Money Transfers_ menu on the navigation bar by selecting a transfer type.
+BankSystem supports two types of money transfers - internal and global / worldwide. Both can be accessed by selecting the _New Transfer_ option on the _Money Transfers_ menu on the navigation bar and selecting a transfer type.
 
 ![Money Transfers menu](https://i.imgur.com/bwahU6I.png)
 
