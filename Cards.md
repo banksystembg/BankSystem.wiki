@@ -18,7 +18,7 @@ Deletions are permanent and a deleted card is invalidated immediately.
 ***
 ### Purchases
 
-> Note: Card purchases require the _CentralApi_ to be [[set up and running|Getting started#configuration]]
+> Note: Card purchases require the _CentralApi_ to be [[set up and running|Getting started#configuration]].
 
 To make a purchase, a user must provide the card number, cardholder name, expiration date, and security code to the merchant website.
 
