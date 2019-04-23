@@ -1,24 +1,6 @@
 **BankSystem** is an open-source web project where users can create bank accounts, transfer money, create payment cards, pay with them or directly through their account, etc.
 It supports connecting multiple banks together through the _CentralApi_. This allows money to be securely transferred between **separate instances of BankSystem** running on different machines.
 
-## Project links
-
-We have set up a network of two BankSystem instances and one [[DemoShop]], connected through a _CentralApi_. This network supports all BankSystem functionality, including [[Global transfers|Money transfers#Global--worldwide-transfers]], [[Direct payments]] and [[Card payments|Cards#Purchases]].
-
-|Project |Address
-|-|-
-|**DemoShop** |https://banksystem-demoshop.azurewebsites.net/
-|**Bank system 1** <br><br> **Transfer details:** <br> * Bank name - _Bank system_ <br> * Bank country - _Bulgaria_ <br> * Bank code - _ABC_ |https://banksystem1.azurewebsites.net/
-|**Bank system 2** <br><br> **Transfer details:** <br> * Bank name - _Bank system 2_ <br> * Bank country - _Germany_ <br> * Bank code - _CBA_ |https://banksystem2.azurewebsites.net/
-
-All of these projects have a demo account already registered:
-
-| Email                 | Password 
-|-----------------	|----------
-| test@test.com         | Test123$
-
-Additionally, all bank accounts created have an initial balance of €500 for demonstration purposes.
-
 ## Wiki pages
 
 ### [[Getting started]]
