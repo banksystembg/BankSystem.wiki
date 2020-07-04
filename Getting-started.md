@@ -25,6 +25,8 @@ Example:
 
 The CentralApiAddress, Key and CentralApiPublicKey options can be configured later after setting up the CentralApi.
 
+### Generate RSA key
+Simply run the project in src/RSAKeyGenerator/RSAGenerator directory and it will generate RSA key. 
 ### Automatically generated user
 
 If there are no users in the database, the app will automatically create one for testing purposes. An account containing €10000 will also be generated. Its login details are listed below:
